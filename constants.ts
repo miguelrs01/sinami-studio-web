@@ -42,7 +42,7 @@ export const APPS: App[] = [
     status: "Released",
     appLink: "https://play.google.com/store/apps/details?id=com.mrodr.yonunca", // Android
     appIosLink: "",
-    appWebLink: "https://sinamistudio.com/apps/yo-nunca/play-party/", // Web
+    appWebLink: "https://sinamistudio.com/apps/yo-nunca/v130/play-party/", // Web
     comingSoon: false,
     features: [
       "Multijugador offline y online",
@@ -65,10 +65,10 @@ export const APPS: App[] = [
       'https://play-lh.googleusercontent.com/ENbHxaQ73geC5sGbKrowj7RFBrZQwBA7BV_MQe1w_3861QBxJJk_1NoibxTJvd4FzYyA8wezdkzC_AwpBFFwFQ=w1052-h592-rw'
 
     ],
-    platform: ["Android", "iOS"],
+    platform: ["Android"],
     status: "Released",
     appLink: "https://play.google.com/store/apps/details?id=com.sinami.lodigo", // Android
-    appIosLink: "https://apps.apple.com/us/app/lo-digo/id6757181330",
+    appIosLink: "",
     appWebLink: "", // Web
     comingSoon: false,
     features: [
@@ -86,7 +86,7 @@ export const APPS: App[] = [
     thumbnailUrl: `https://play-lh.googleusercontent.com/0dYOQ4i8pktiNFD7-B_XmzqQXAsPOmBmj_RUEwySEK6vtH4pjSb8H89QC_WYNZXYcmle8e0B3tPY-tTOigUEEQ=w480-h960-rw`,
     heroUrl: `https://play-lh.googleusercontent.com/0dYOQ4i8pktiNFD7-B_XmzqQXAsPOmBmj_RUEwySEK6vtH4pjSb8H89QC_WYNZXYcmle8e0B3tPY-tTOigUEEQ=w480-h960-rw`,
     screenshots: [],
-    platform: ["Android", "iOS", "Web"],
+    platform: ["Android", "Web"],
     status: "In Development",
     appLink: "", // Android
     appIosLink: "",

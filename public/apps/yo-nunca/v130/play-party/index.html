@@ -1,0 +1,727 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Yo Nunca Party | Juega con tus amigos</title>
+  <meta name="description" content="Entra en una sala de Yo Nunca Party, juega con tus amigos y descubre historias. Puedes jugar desde el navegador." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Yo Nunca" />
+  <meta property="og:title" content="Yo Nunca Party | Juega con tus amigos" />
+  <meta property="og:description" content="Una pregunta, mil historias. Entra y juega a Yo Nunca con tus amigos." />
+  <meta property="og:image" content="https://sinamistudio.com/apps/yo-nunca/v130/play-party/icon-512.png" />
+  <meta property="og:image:alt" content="Icono de Yo Nunca Party" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Yo Nunca Party | Juega con tus amigos" />
+  <meta name="twitter:description" content="Una pregunta, mil historias. Juega con tus amigos." />
+  <meta name="referrer" content="no-referrer" />
+  <link rel="icon" type="image/png" href="./icon-512.png" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    :root{color-scheme:dark;--bg:#07111f;--card:rgba(10,23,42,.86);--line:rgba(103,232,249,.18);--text:#effaff;--muted:#97acc6;--accent:#67e8f9;--ok:#34d399;--warn:#f59e0b;--danger:#fb7185;--radius:22px;--shadow:0 24px 80px rgba(0,0,0,.42)}
+    *{box-sizing:border-box}html,body{margin:0;min-height:100%}body{font-family:"Segoe UI",Arial,sans-serif;color:var(--text);background:radial-gradient(circle at top left,rgba(103,232,249,.18),transparent 32%),radial-gradient(circle at bottom right,rgba(244,114,182,.12),transparent 28%),linear-gradient(180deg,#08111e,#07111f);padding:max(16px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}
+    .shell{width:min(980px,100%);margin:0 auto;display:grid;gap:16px}.card{background:linear-gradient(180deg,rgba(14,27,49,.96),rgba(8,18,33,.94));border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}.hero,.panel,.download{padding:20px}.top{display:flex;gap:16px;align-items:center}.logo{width:110px;height:110px;border-radius:24px;display:grid;place-items:center;border:none;background:none}.logo img{width:100px;height:100px;border-radius:20px}.eyebrow{margin:0 0 6px;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}h1,h2{margin:0}h1{font-size:clamp(1.8rem,4vw,3rem);line-height:1}h2{font-size:clamp(1.15rem,3vw,1.5rem)}p{margin:0}.sub,.copy,.hint,.muted{color:var(--muted);line-height:1.5}.sub{margin-top:10px}.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.pill{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:8px 14px;border-radius:999px;border:1px solid rgba(148,163,184,.18);background:rgba(15,23,42,.55);color:#cde4ff;font-size:.9rem}.pill.ok{border-color:rgba(52,211,153,.34);background:rgba(6,78,59,.28);color:#b8ffd9}.pill.warn{border-color:rgba(245,158,11,.34);background:rgba(120,53,15,.25);color:#fde7b1}.pill.danger{border-color:rgba(251,113,133,.32);background:rgba(127,29,29,.28);color:#ffd5dc}.join{display:grid;gap:14px;margin-top:20px;padding:18px;border-radius:18px;background:rgba(6,16,31,.58);border:1px solid rgba(103,232,249,.1)}label{font-size:.84rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase}.inputRow{display:grid;grid-template-columns:1fr;gap:10px;align-items:center;padding:8px 10px 8px 14px;border-radius:16px;border:1px solid rgba(103,232,249,.2);background:rgba(7,17,31,.74)}.inputRow:focus-within{border-color:var(--accent);box-shadow:0 0 0 4px rgba(34,211,238,.12)}input{width:100%;min-width:0;padding:6px 0;border:0;outline:0;background:transparent;color:var(--text);font-size:clamp(1rem,3vw,1.15rem);font-weight:800;text-transform:uppercase;letter-spacing:.28em}input::placeholder{color:rgba(149,172,198,.58)}.actions,.footer,.stores,.votes,.reacts{display:flex;flex-wrap:wrap;gap:12px}.stats{display:flex;gap:12px}.btn{min-height:48px;padding:12px 18px;border-radius:14px;border:0;cursor:pointer;font-weight:800;letter-spacing:.04em;transition:transform .16s ease,opacity .16s ease}.btn:hover:not(:disabled){transform:translateY(-1px)}.btn:disabled{opacity:.55;cursor:not-allowed;transform:none}.primary{background:linear-gradient(135deg,#67e8f9,#22d3ee);color:#04131f;box-shadow:0 4px 16px rgba(103,232,249,.24);font-size:1.05rem;min-height:56px;padding:14px 28px;border-radius:12px}.primary:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 8px 24px rgba(103,232,249,.36)}.primary:active:not(:disabled){transform:translateY(0px)}.ghost{background:rgba(17,24,39,.72);color:var(--text);border:1px solid rgba(103,232,249,.16)}.danger{background:rgba(127,29,29,.42);color:#ffe7ec;border:1px solid rgba(251,113,133,.2)}#btnYes{background:rgba(34,197,94,.8);color:#fff;text-align:center}#btnNo{background:rgba(239,68,68,.8);color:#fff;text-align:center}.status{margin-top:16px;padding:14px 16px;border-radius:16px;border:1px solid rgba(103,232,249,.16);background:rgba(12,26,48,.68);line-height:1.5;font-size:.92rem}.status.success{border-color:rgba(52,211,153,.32);background:rgba(6,78,59,.3);color:#b9ffdd}.status.error{border-color:rgba(251,113,133,.3);background:rgba(127,29,29,.28);color:#ffd5dc}.status.warn{border-color:rgba(245,158,11,.28);background:rgba(120,53,15,.3);color:#ffe7bb}.footer{align-items:center;justify-content:space-between;margin-top:18px;padding-top:16px;border-top:1px solid rgba(103,232,249,.1)}.stats{margin-top:18px}.stat{flex:1 1 160px;padding:16px;border-radius:16px;border:1px solid rgba(103,232,249,.12);background:rgba(10,24,45,.74)}.stat b{display:block;margin-top:6px;font-size:1.2rem}#resultsCard .stat{padding:12px}#resultsCard .stat b{font-size:1.2rem;margin-top:4px}.si{color:#22c55e}.no{color:#ef4444}.sin-votar{color:#6b7280}.questionShell,.summaryItem{padding:18px;border-radius:18px;border:1px solid rgba(103,232,249,.12);background:rgba(10,24,45,.74)}.meta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}.question{font-size:clamp(1.35rem,4vw,1.95rem);line-height:1.24;font-weight:800}#yoNuncaText{color:#1e40af;font-weight:700;font-size:0.8em}.votes button{flex:1 1 220px;text-align:left;min-height:64px}.votes strong{display:block;margin-bottom:4px;font-size:1rem}.votes span,.voteHint{font-size:.92rem;color:var(--muted)}.voteHint{min-height:1.4em;margin-top:10px}.reacts{margin-top:18px;display:flex;gap:12px}.react{flex:1 1 92px;display:flex;align-items:center;justify-content:center;gap:4px;min-height:72px;background:rgba(9,23,42,.78);color:var(--text);border:1px solid rgba(103,232,249,.14);font-size:1.2rem}.react.active{background:rgba(217,70,239,.18);border-color:rgba(244,114,182,.7);box-shadow:0 0 0 1px rgba(244,114,182,.24) inset}.summary{display:grid;gap:12px;margin-top:18px}.download .stores{margin-top:18px}.store{flex:1 1 220px;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:12px 16px;border-radius:16px;border:1px solid rgba(103,232,249,.16);background:rgba(12,26,48,.68);text-decoration:none;font-size:.95rem}.store .icon-text{display:inline-flex;align-items:center;gap:10px}.store .store-text{display:inline}.game-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;padding:12px 16px;border-radius:12px;background:rgba(10,23,42,.86);border:1px solid rgba(103,232,249,.18)}.room-code{font-size:.9rem;color:var(--muted)}.room-code span{font-weight:700;color:var(--text)}.hidden{display:none!important}@media (min-width:860px){.shell{grid-template-columns:minmax(0,1.08fr) minmax(320px,.92fr)}.hero,.download{grid-column:1/2}.game{grid-column:2/3;position:sticky;top:16px;align-self:start}}@media (max-width:640px){.top{align-items:flex-start}.logo{width:90px;height:90px;border-radius:18px}.logo img{width:80px;height:80px;border-radius:16px}.actions{flex-direction:row;gap:8px}.actions button{flex:1;min-height:48px;padding:10px 16px;font-size:.9rem}.stores{flex-direction:row;gap:6px}.store{flex:1 1 auto;min-height:32px;padding:4px 8px;font-size:.65rem;gap:3px}.store i{font-size:.75rem}.btn,.pill{width:100%}.game{order:3}}
+    #androidInviteShell .store,#androidInviteShell .btn{width:100%;min-height:48px;font-size:1rem;line-height:1.35;padding:12px 16px;text-align:center;border-radius:12px;font-weight:700}
+    #androidInviteShell .store.primary{background:linear-gradient(135deg,#6ee7b7,#22d3ee);color:#06251f;border:1px solid #6ee7b7;min-height:56px;font-size:1.05rem}
+    #androidInviteShell .store.ghost,#androidInviteShell .btn.ghost{color:#e6faff;background:#152b45;border:1px solid #5b88a6}
+    #inviteCode{font-size:1.25rem}
+    #androidHostStore{width:100%;min-height:54px;font-size:1rem;font-weight:800;margin-top:12px;background:linear-gradient(135deg,#6ee7b7,#22d3ee);color:#06251f;border:1px solid #6ee7b7}
+    #webJoinExplanation{max-width:42rem}
+    /* Match the Android app: ink canvas, playful details and high contrast. */
+    :root{--bg:#0b1020;--card:#151e30;--line:#28354b;--text:#f5f7fb;--muted:#a9b5c9;--accent:#67e8d2;--radius:22px;--shadow:0 10px 24px #05091280}
+    html{background:var(--bg);-webkit-text-size-adjust:100%}body{min-height:100vh;min-height:100dvh;background:radial-gradient(ellipse at 50% 0%,#14253a,var(--bg) 48%);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:max(20px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+    .shell{width:min(100%,520px);display:flex;flex-direction:column;gap:14px}.card{background:var(--card);border-color:var(--line);box-shadow:var(--shadow)}
+    .hero,.panel,.download{padding:20px}.top{flex-direction:column;align-items:center;text-align:center;gap:12px}.logo{position:relative;width:140px;height:76px;isolation:isolate}.logo img{width:64px;height:64px;border:1px solid #8790b4;transform:rotate(-5deg);box-shadow:3px 4px 0 #ff8cbb26}
+    .logo::before,.logo::after{position:absolute;font-size:1.55rem;font-weight:900;line-height:1;content:"✦";pointer-events:none}.logo::before{left:10px;top:14px;color:#ffd27b;transform:rotate(-20deg)}.logo::after{right:11px;bottom:15px;color:#ff8cbb;transform:rotate(15deg)}
+    h1{font-size:clamp(1.75rem,7vw,2.4rem);font-weight:850;letter-spacing:-.04em;line-height:1.1;overflow-wrap:anywhere}h2{font-size:1.18rem;line-height:1.3;letter-spacing:-.015em}.eyebrow{color:#aeb8ff;letter-spacing:.07em;font-weight:800;font-size:.8rem;margin-bottom:8px}.sub{font-size:.96rem;text-align:center}
+    .pills{justify-content:center;gap:6px;margin-top:16px}.pill{width:auto;min-height:34px;padding:7px 12px;border-color:#3a4b64;background:#101b2c;color:#cbd6e8;font-size:.82rem;font-weight:700}
+    .join{padding:14px;margin-top:16px;gap:12px;background:#101b2c;border-color:#294258}.join label{display:block;color:#f5f7fb;font-size:.84rem;margin-bottom:6px}.inputRow{padding:8px 12px;min-height:54px;background:#0b1020;border-color:#52617d}.inputRow input{font-size:1.1rem;letter-spacing:.18em;text-align:center;min-height:34px}.inputRow:focus-within{border-color:var(--accent);box-shadow:0 0 0 2px #67e8d240}.join .hint{font-size:.85rem;margin-top:7px}
+    .btn,.store{font:inherit;font-weight:800;letter-spacing:normal;line-height:1.25;min-height:48px;width:auto;overflow-wrap:anywhere}.actions button,.actions a{flex:1;width:100%;font-size:1rem}
+    .primary,#androidInviteShell .store.primary,#androidHostStore{background:#67e8d2;color:#102322;border:1px solid #67e8d2;box-shadow:0 4px 0 #318f86;min-height:54px;border-radius:14px}.primary:hover:not(:disabled){box-shadow:0 4px 0 #318f86}.primary:active:not(:disabled){transform:translateY(2px);box-shadow:0 2px 0 #318f86}.primary:disabled{background:#2b3849;color:#b8c5d5;border-color:#394b60;box-shadow:none;opacity:1}
+    .ghost,#androidInviteShell .store.ghost,#androidInviteShell .btn.ghost,.store{color:#e6edf9;background:#1b2840;border:1px solid #4a607d}.danger{color:#ffb5c9;background:#43283b;border:1px solid #825369}.status{border-color:#3b4e6a;background:#1b2840;color:#e5edf9;overflow-wrap:anywhere}.status.error{background:#43283b;border-color:#a36b85;color:#ffe1ed}
+    .game{position:static;width:100%;align-self:center;order:0}.game-header{gap:10px;flex-wrap:wrap;background:#101b2c;border-color:#35455e;margin-bottom:14px;padding:9px 12px}.game-header .btn{width:auto;min-height:44px;font-size:.83rem;padding:8px 12px}.questionShell{position:relative;text-align:center;background:#182139;border:1px solid #56618a;border-bottom:3px solid #6c78a9;border-radius:20px;padding:20px 14px;box-shadow:0 5px 0 #10182b}
+    .questionShell::after{position:absolute;content:"✦";color:#ffd27b;bottom:8px;right:13px;pointer-events:none}.meta{justify-content:center;margin-bottom:18px}.question{font-size:clamp(1.5rem,5.8vw,2rem);line-height:1.32;overflow-wrap:anywhere;letter-spacing:-.02em}#yoNuncaText{font-size:.85rem;color:#aeb8ff;text-transform:uppercase;letter-spacing:.08em;font-weight:850}.votes{gap:9px}.votes button{flex:1 1 43%;min-width:0;min-height:58px;font-size:1rem;padding:10px;border-radius:14px}.votes strong{margin:0;overflow-wrap:anywhere}
+    #btnYes{background:#224c48;border:1px solid #67e8d2;color:#a4f6e8}#btnNo{background:#452d47;border:1px solid #ff8cbb;color:#ffb6d2}#btnYes:disabled,#btnNo:disabled{opacity:.55}
+    .stats{gap:8px}.stat{flex:1 1 0;min-width:0;padding:11px 6px;background:#101b2c;border-color:#35455e;text-align:center}.stat span{font-size:.77rem;overflow-wrap:anywhere}.stat b{overflow-wrap:anywhere}.si{color:#67e8d2}.no{color:#ff8cbb}.sin-votar{color:#a9b5c9}
+    .reacts{gap:8px}.react{flex:1 1 40%;min-height:52px;background:#101b2c;border-color:#52617d;font-size:1.15rem}.react.active{background:#45304c;border-color:#ff8cbb;box-shadow:none}
+    .summaryItem{background:#182139;border-color:#3e4c69;display:grid;gap:6px;overflow-wrap:anywhere}.summaryItem strong{line-height:1.45}.footer{gap:10px;border-color:#35455e}.footer .copy{font-size:.82rem}.download-copy{color:var(--muted);line-height:1.5}
+    #androidInviteShell .hero{text-align:center}#androidInviteShell .join{text-align:left}#inviteCode{text-align:center;font-size:1.25rem}
+    button:focus-visible,a:focus-visible{outline:2px solid #67e8d2;outline-offset:3px}input{font-size:16px}.status[role=status]{overflow-wrap:anywhere}
+    .game:not(.hidden){display:flex;flex-direction:column;min-height:calc(100vh - 40px);min-height:calc(100dvh - 40px)}.game .panel:not(.hidden){margin-block:auto}.game #lobbyStatus{font-size:.87rem;line-height:1.25}.game #lobbyCard .stat{padding-inline:5px}
+    @media(max-width:360px){body{padding-inline:12px}.hero,.panel,.download{padding:15px}.join{padding:12px}.game-header{padding:8px}}
+    @media(prefers-reduced-motion:reduce){.btn{transition:none}.btn:hover:not(:disabled){transform:none}}
+    /* Guest view mirrors the React Android PartyScreen, rather than a separate game design. */
+    #partyGameShell{width:min(100%,672px)}body:has(#gamePanel:not(.hidden)){background:#0b1020}#partyGameShell:has(.game:not(.hidden)){gap:0}
+    #partyGameShell .game:not(.hidden){width:100%;min-height:0;display:flex;flex-direction:column;align-self:stretch;gap:0;border:1px solid #28354b;background:#151e30;border-radius:20px;padding:16px;box-shadow:none}
+    #partyGameShell .game .panel:not(.hidden){margin:0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;overflow:visible}
+    #partyGameShell .game-header{order:10;display:block;margin:16px 0 0;padding:0;border:none;background:none;border-radius:0}
+    #partyGameShell .game-header .room-code{display:none}
+    #partyGameShell .game-header #btnLeaveGame{display:block;width:100%;min-height:48px;color:#f5f7fb;background:#1b263b;border:1px solid #35455e;border-radius:12px;font-size:1rem;font-weight:700}
+    .native-lobby-heading{font-size:1.25rem;font-weight:700;margin-bottom:4px}.native-game-code{font-size:.875rem;font-weight:600;color:#67e8d2;margin-bottom:12px}.native-connection{font-size:.875rem;color:#a9b5c9;margin-bottom:16px}.native-connection b{color:#67e8d2}.native-lobby-hint{background:#0b1020;color:#f5f7fb;border:1px solid #28354b;border-radius:12px;padding:10px;font-size:.875rem;line-height:1.45}
+    .native-room-line{text-align:center;font-size:.75rem;color:#a9b5c9;margin-bottom:16px}.native-room-line [data-room-code]{font-family:monospace;color:#67e8d2;font-size:.8rem}
+    #questionCard{text-align:center}#questionCard .questionShell{padding:0;border:0;border-radius:0;background:none;box-shadow:none}#questionCard .questionShell::after{display:none}
+    #questionCard .meta{gap:0;margin:0 0 8px}#questionCard .meta .pill{color:#67e8d2;font-size:.75rem;text-transform:uppercase;letter-spacing:.05em;background:none;border:0;min-height:0;padding:0;font-weight:400;gap:4px}
+    #questionCard .question{font-size:1.5rem;font-weight:600;line-height:1.375;letter-spacing:-.025em;margin-bottom:24px}#yoNuncaText{display:block;color:#67e8d2;font-size:.75rem;line-height:1.4;font-weight:600;letter-spacing:.1em;margin-bottom:12px}#questionCard .question br{display:none}#questionPhrase{min-height:4rem;display:flex;align-items:center;justify-content:center;overflow-wrap:anywhere}
+    .native-play-stat{font-size:.875rem;color:#a9b5c9;margin-bottom:4px}.native-play-stat b{color:#67e8d2}.native-play-stat.votes-received{margin-bottom:20px}
+    #questionCard .votes{display:grid;grid-template-columns:1fr;gap:12px}#questionCard .votes button{min-height:56px;display:grid;place-items:center;line-height:1.3;border-radius:12px;font-size:1rem;font-weight:600}
+    #btnYes{background:rgba(103,232,210,.10);border:1px solid rgba(103,232,210,.5);color:#67e8d2}#btnNo{background:rgba(196,181,253,.10);border:1px solid rgba(196,181,253,.5);color:#c4b5fd}#btnYes:disabled,#btnNo:disabled{background:#0b1020;border-color:#28354b;color:#a9b5c9;opacity:.7}.voteHint{margin-top:16px;color:#67e8d2;min-height:0}.voteHint:empty{display:none}
+    #resultsCard{text-align:center}#resultsCard h2{font-size:1.5rem;font-weight:700;margin:0 0 16px}.stats{gap:8px;margin:0 0 20px}.stat{background:#0b1020;border-color:#28354b;border-radius:12px}#resultsCard .stat{padding:10px 6px}#resultsCard .stat span{color:#a9b5c9;font-size:.75rem}#resultsCard .stat b{font-size:1.5rem;font-weight:600;margin:2px 0 0;font-variant-numeric:tabular-nums}#resYes{color:#67e8d2}#resNo{color:#c4b5fd}#resNV{color:#a9b5c9}
+    .native-react-panel{background:#0b1020;border:1px solid #28354b;border-radius:12px;padding:16px}.native-react-panel>p{font-size:.75rem;letter-spacing:.05em;text-transform:uppercase;color:#a9b5c9;margin:0 0 12px}.reacts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0}.react{width:auto;min-width:0;min-height:44px;background:#151e30;border-color:#28354b;border-radius:12px;padding:8px 4px;font-size:1.125rem;font-weight:400;gap:4px}.react span{font-size:.875rem}.react.active{background:rgba(196,181,253,.15);border-color:rgba(196,181,253,.6)}
+    .native-finished-title{text-align:center;font-size:1.875rem;font-weight:700;margin-bottom:8px}.native-recap{text-align:center;font-size:1rem;color:#a9b5c9;margin-bottom:20px}.summary{max-height:45vh;overflow-y:auto;gap:8px;padding-right:4px;margin:0}.summaryItem{padding:10px;background:#0b1020;border:1px solid #28354b;border-radius:12px;gap:6px}.summaryItem .muted{font-size:.75rem}.summaryItem .muted:first-child{color:#67e8d2}.summaryItem strong{font-size:.875rem;font-weight:400}
+    .native-share-panel{margin-top:20px;border:1px solid rgba(103,232,210,.25);border-radius:20px;background:#0b1020;text-align:center;padding:16px}.native-share-panel>p{font-size:.875rem;color:#f5f7fb;margin-bottom:12px}.native-share-panel #guestShare{width:100%;min-height:48px}.native-share-panel #guestShareStatus:empty{display:none}
+    #closedCard{text-align:center}#closedCard h2{color:#ffb5c9;font-size:1.125rem}
+    #partyGameShell .join h2{font-size:1.25rem;margin:0 0 2px}#partyGameShell .join>p.hint{margin:0;color:#a9b5c9}
+    @media(min-width:640px){#partyGameShell .game:not(.hidden){padding:24px}#questionCard .question{font-size:1.875rem}#questionCard .votes{grid-template-columns:1fr 1fr}}
+    /* Shared party/classic identity: a real question deck, not a settings panel. */
+    #partyGameShell{width:min(100%,520px)}body:has(#gamePanel:not(.hidden)){background:#15172c;background-image:radial-gradient(ellipse at 0% 12%,#29314d 0%,transparent 55%),radial-gradient(ellipse at 100% 90%,#322544 0%,transparent 60%),radial-gradient(ellipse at 95% 0%,#1b3842 0%,transparent 45%),linear-gradient(155deg,#151b30,#171527 65%,#1e1932)}
+    #partyGameShell .game:not(.hidden){background:none;border:none;padding:0;border-radius:0;box-shadow:none;min-height:calc(100vh - 40px);min-height:calc(100dvh - 40px);justify-content:center}
+    #partyGameShell .game .panel:not(.hidden){margin:0;width:100%}
+    #partyGameShell .game-header{margin:12px 0 0}
+    .native-room-line{font-size:.81rem;margin-bottom:12px}
+    #questionCard .questionShell,.party-deck,#partyGameShell #lobbyCard:not(.hidden){position:relative;box-sizing:border-box;width:100%;border:1px solid #56618a;border-bottom:3px solid #6c78a9;border-radius:24px;padding:24px 20px;background:#182139;box-shadow:0 8px 0 #10182b,0 12px 32px #05091280;overflow-wrap:anywhere}
+    #questionCard .questionShell::before,.party-deck::before,#lobbyCard::before,#questionCard .questionShell::after,.party-deck::after,#lobbyCard::after{position:absolute;content:"✦";font-size:1.2rem;line-height:1;color:#ff8cbb;top:15px;left:15px;pointer-events:none;display:block}
+    #questionCard .questionShell::after,.party-deck::after,#lobbyCard::after{color:#ffd27b;top:auto;left:auto;bottom:15px;right:15px;font-size:.95rem}
+    #questionCard .questionShell{min-height:220px;display:flex;flex-direction:column;justify-content:center;text-align:center;padding:24px 20px 30px}
+    #questionCard .meta{gap:0;margin:0 0 20px}#questionCard .meta .pill{color:#ffd27b;font-weight:750;letter-spacing:normal;font-size:.77rem;text-transform:none}
+    #questionCard .question{margin:0;font-size:clamp(1.55rem,5.5vw,2.2rem);font-weight:750;line-height:1.32;letter-spacing:-.02em;color:#f5f7fb}
+    #yoNuncaText{font-size:.88rem;text-transform:uppercase;letter-spacing:.08em;font-weight:800;color:#aeb8ff;margin-bottom:14px}
+    #questionPhrase{min-height:0;display:block;overflow-wrap:anywhere}
+    .party-hud{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 12px;color:#a9b5c9;font-size:.84rem;margin:20px 0 12px}.party-hud .native-play-stat{font-size:inherit;margin:0}
+    #questionCard .votes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#questionCard .votes button{min-height:58px;font-weight:600;line-height:1.3}
+    #partyGameShell #lobbyCard:not(.hidden){padding:28px 20px;text-align:center}.native-lobby-heading{font-size:1.5rem;margin-top:5px}
+    .party-deck.results-deck{padding:26px 18px}.native-share-panel{margin-top:20px}
+    @media(max-width:360px){#questionCard .questionShell,.party-deck{padding-inline:16px}.party-hud{font-size:.77rem;gap:4px 8px}}
+  </style>
+</head>
+<body>
+  <main class="shell hidden" id="androidInviteShell">
+    <section class="card hero" aria-labelledby="inviteTitle">
+      <div class="top"><div class="logo"><img src="./icon-512.png" alt="" /></div></div>
+      <p class="eyebrow">Yo Nunca Party</p>
+      <h1 id="inviteTitle">Te han invitado a jugar</h1>
+      <p class="sub" id="inviteHint">Descarga Yo Nunca en Android o entra desde este navegador.</p>
+      <div class="join">
+        <label for="inviteCode" id="inviteCodeLabel">Código de sala</label>
+        <div class="inputRow"><input id="inviteCode" readonly /></div>
+        <button class="btn ghost" type="button" id="inviteCopy">Copiar código</button>
+        <a class="store primary" id="invitePlayStore" target="_blank" rel="noopener noreferrer">Descargar en Google Play</a>
+        <p class="hint" id="inviteInstallHelp">Al instalar, abre Modo Party e introduce este código. La invitación queda aquí.</p>
+        <a class="store ghost" id="inviteOpenApp">Ya tengo la app: abrir sala</a>
+        <a class="store ghost" id="inviteContinueWeb">Jugar en el navegador</a>
+        <p class="hint" id="inviteCopyStatus" role="status"></p>
+      </div>
+    </section>
+  </main>
+  <main class="shell" id="partyGameShell">
+    <section class="card hero">
+      <div class="top">
+        <div class="logo"><img src="./icon-512.png" alt="Yo Nunca Party" /></div>
+        <div>
+          <p class="eyebrow" data-play-text="eyebrow">Modo party online</p>
+          <h1>Yo Nunca Party</h1>
+        </div>
+      </div>
+      <p class="sub hidden" id="webJoinExplanation"></p>
+      <a class="store primary hidden" id="androidHostStore" href="https://play.google.com/store/apps/details?id=com.mrodr.yonunca"
+        target="_blank" rel="noopener noreferrer">Descarga Yo Nunca y crea tu sala</a>
+      <div class="pills">
+        <span class="pill" id="pillConn" data-play-text="loading">Preparando la conexión…</span>
+        <span class="pill hidden" id="pillRoom">Sala</span>
+        <span class="pill hidden" id="pillPhase">Lobby</span>
+        <span class="pill hidden" id="pillPlayers">Jugadores: 0</span>
+        <span class="pill hidden" id="pillVotes">Votos: 0</span>
+        <span class="pill hidden" id="pillTimer">Tiempo: --s</span>
+      </div>
+      <div class="join" id="joinSection">
+        <h2 data-play-text="nativeJoinTitle">Unirme como jugador</h2>
+        <p class="hint" data-play-text="nativeJoinBody">Escribe el código de partida que te comparta el anfitrión.</p>
+        <div>
+          <label for="roomCode" data-play-text="roomCode">Codigo de sala</label>
+          <div class="inputRow">
+            <input id="roomCode" type="text" maxlength="8" placeholder="ABC123" enterkeyhint="go" autocomplete="off" autocapitalize="characters" spellcheck="false" />
+          </div>
+          <p class="hint" data-play-text="roomHint">Añade el codigo de la sala para unirte</p>
+        </div>
+        <div class="actions" id="joinControls"><button class="btn primary" id="joinButton" type="button" disabled><span class="btn-text" data-play-text="nativeJoinButton">Unirse a la sala</span></button></div>
+      </div>
+      <div id="statusLine" class="status hidden" role="status"></div>
+      <button id="bootstrapRetry" class="btn ghost hidden" type="button" style="margin-top:12px">Reintentar</button>
+      <div class="footer hidden" id="roomFooter">
+        <p class="copy" data-play-text="presence">Tu presencia se publica en Firebase mientras la sala siga viva. Si cierras esta pagina, se limpia automaticamente.</p>
+        <button class="btn danger" id="btnLeave" type="button" disabled data-play-text="leave">Salir de la sala</button>
+      </div>
+    </section>
+
+    <section class="game hidden" id="gamePanel">
+      <div class="status hidden" id="gameStatus" role="status" style="margin-bottom:14px"></div>
+      <article class="card panel hidden" id="lobbyCard">
+        <h2 class="native-lobby-heading"><span data-play-text="room">Sala</span> <span data-room-code></span></h2>
+        <p class="native-game-code"><span data-play-text="nativeGameCode">Código de partida</span> <span data-room-code></span></p>
+        <p class="native-connection"><span data-play-text="nativeConn">Estado de conexión</span>: <b id="nativeLobbyConnection">Conectado</b></p>
+        <p class="native-lobby-hint" id="nativeLobbyHint" data-play-text="nativeWait">Esperando que el anfitrión inicie la partida…</p>
+        <div class="stats hidden">
+          <div class="stat"><span class="muted" data-play-text="players">Jugadores</span><b id="lobbyPlayers">0</b></div>
+          <div class="stat"><span class="muted" data-play-text="rounds">Rondas</span><b id="roundTotalLobby">10</b></div>
+          <div class="stat"><span class="muted" data-play-text="state">Estado</span><b id="lobbyStatus">Lobby</b></div>
+        </div>
+      </article>
+
+      <article class="card panel hidden" id="questionCard">
+        <p class="native-room-line"><span data-play-text="nativeCode">Código</span>: <span data-room-code></span></p>
+        <div class="questionShell">
+          <div class="meta">
+            <span class="pill warn"><span data-play-text="round">Ronda</span>&nbsp; <span id="roundNow">1</span> / <span id="roundTotal">10</span></span>
+            <span class="pill" id="questionStatusPill">Pregunta activa</span>
+          </div>
+          <p class="question">
+            <span id="yoNuncaText">Yo nunca...</span><br>
+            <span id="questionPhrase">...</span>
+          </p>
+        </div>
+        <div class="party-hud"><p class="native-play-stat"><span data-play-text="nativeTime">Tiempo restante</span>: <b id="nativeTimeLeft">—</b></p>
+        <p class="native-play-stat votes-received"><span data-play-text="nativeVotes">Votos recibidos</span>: <span id="nativeVotesReceived">0/0</span></p></div>
+        <div class="votes">
+          <button class="btn ghost" id="btnYes" type="button"><strong data-play-text="yes">Lo he hecho</strong></button>
+          <button class="btn ghost" id="btnNo" type="button"><strong data-play-text="no">No lo he hecho</strong></button>
+        </div>
+        <p class="voteHint" id="votedHint"></p>
+      </article>
+      <article class="card panel hidden" id="resultsCard">
+        <p class="native-room-line"><span data-play-text="nativeCode">Código</span>: <span data-room-code></span></p>
+        <div class="party-deck results-deck"><h2 data-play-text="resultsTitle">Resultados de la ronda</h2>
+
+        <div class="stats">
+          <div class="stat"><span class="muted si" data-play-text="nativeYes">Lo han hecho</span> <b id="resYes">0</b></div>
+          <div class="stat"><span class="muted no" data-play-text="nativeNo">No lo han hecho</span> <b id="resNo">0</b></div>
+          <div class="stat"><span class="muted sin-votar" data-play-text="nativeNV">No votado</span> <b id="resNV">0</b></div>
+        </div>
+        <div class="native-react-panel"><p data-play-text="nativeReact">Reacciona al resultado</p>
+        <div class="reacts">
+          <button class="btn react" data-r="wow" type="button">😲 <span id="rcWow">0</span></button>
+          <button class="btn react" data-r="heart" type="button">❤️ <span id="rcHeart">0</span></button>
+          <button class="btn react" data-r="laugh" type="button">😂 <span id="rcLaugh">0</span></button>
+          <button class="btn react" data-r="fire" type="button">🔥 <span id="rcFire">0</span></button>
+        </div></div></div>
+      </article>
+
+      <article class="card panel hidden" id="finishedCard">
+        <p class="native-room-line"><span data-play-text="nativeCode">Código</span>: <span data-room-code></span></p>
+        <div class="party-deck results-deck"><h2 data-play-text="nativeFinished" class="native-finished-title">Partida finalizada</h2>
+        <p class="native-recap" id="nativeRecap"></p>
+        <div class="summary" id="summaryList"></div></div>
+        <div class="native-share-panel"><p data-play-text="nativeShare">Una noche de Yo Nunca Party. ¿Te atreves a jugar con nosotros?</p>
+        <button class="btn primary" type="button" id="guestShare">Reta a tus amigos</button>
+        <p id="guestShareStatus" class="hint" role="status" style="overflow-wrap:anywhere"></p></div>
+      </article>
+
+      <article class="card panel hidden" id="closedCard">
+        <h2 data-play-text="closedTitle">Sala cerrada</h2>
+        <p class="copy" data-play-text="closedCopy">La conexión ya no está disponible. Sal y entra en otra sala con un nuevo código.</p>
+      </article>
+      <div class="game-header hidden" id="gameHeader">
+        <span class="room-code"><span data-play-text="room">Sala</span>: <span id="gameRoomCode"></span></span>
+        <button class="btn danger" id="btnLeaveGame" type="button" data-play-text="leave">Salir de la sala</button>
+      </div>
+    </section>
+
+    <section class="card download hidden" id="androidDownloadSection">
+      <p class="eyebrow" data-i18n="download_title">Descarga la app</p>
+      <p class="download-copy" data-i18n="download_desc">Si quieres crear salas o jugar tambien desde la app nativa puedes descargarla aquí.</p>
+      <div class="stores">
+        <a href="https://play.google.com/store/apps/details?id=com.mrodr.yonunca" target="_blank" rel="noreferrer" class="store" data-i18n="store_google">
+          <span class="icon-text">
+            <i class="fa-brands fa-google-play" style="color:#63e6be;"></i>
+            <span class="store-text">Google Play</span>
+          </span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <script id="party-invite-router">
+    (function () {
+      const STORE = 'https://play.google.com/store/apps/details?id=com.mrodr.yonunca';
+      const landing = 'https://sinamistudio.com/apps/yo-nunca/v130/play-party/';
+      const localized = {
+        es: ['Te han invitado a jugar','Descarga Yo Nunca en Android o entra desde este navegador.','Código de sala','Copiar código','Descargar en Google Play','Al instalar, abre Modo Party e introduce este código. La invitación queda aquí.','Ya tengo la app: abrir sala','Jugar en el navegador','Código copiado.','Selecciona el código para copiarlo.'],
+        en: ['You’re invited to play','Download Yo Nunca on Android or join from this browser.','Room code','Copy code','Get it on Google Play','After installation, open Party mode and enter this code. Your invitation stays here.','Already installed: open room','Play in browser','Code copied.','Select the code to copy it.'],
+        fr: ['Tu es invité à jouer','Télécharge Yo Nunca sur Android ou joue depuis ce navigateur.','Code de la salle','Copier le code','Télécharger sur Google Play','Après installation, ouvre Party et saisis ce code. Ton invitation reste ici.','Application installée : ouvrir','Jouer dans le navigateur','Code copié.','Sélectionne le code pour le copier.'],
+        de: ['Du bist zum Spielen eingeladen','Lade Yo Nunca für Android herunter oder spiele im Browser.','Raumcode','Code kopieren','Bei Google Play laden','Nach der Installation Party öffnen und diesen Code eingeben. Die Einladung bleibt hier.','App installiert: Raum öffnen','Im Browser spielen','Code kopiert.','Code zum Kopieren auswählen.'],
+        pt: ['Foste convidado para jogar','Descarrega Yo Nunca no Android ou joga neste navegador.','Código da sala','Copiar código','Descarregar no Google Play','Após instalar, abre o modo Party e introduz este código. O convite fica aqui.','Já tenho a app: abrir sala','Jogar no navegador','Código copiado.','Seleciona o código para copiar.'],
+        it: ['Sei invitato a giocare','Scarica Yo Nunca su Android o gioca da questo browser.','Codice della stanza','Copia codice','Scarica da Google Play','Dopo l’installazione, apri Party e inserisci il codice. L’invito rimane qui.','App installata: apri stanza','Gioca nel browser','Codice copiato.','Seleziona il codice per copiarlo.'],
+      };
+      function route(rawUrl, userAgent, platform) {
+        const url = new URL(rawUrl, landing);
+        const candidate = (url.searchParams.get('party') || url.searchParams.get('code') || '').toUpperCase();
+        const code = /^[ABCDEFGHJKLMNPQRSTUVWXYZ23456789]{7}$/.test(candidate) && url.searchParams.get('v')!=='1' ? candidate : '';
+        const requestedVersion=url.searchParams.get('v'); const version = code ? '2' : ''; const android = /Android/i.test([userAgent, platform].join(' '));
+        const lang = (url.searchParams.get('lang') || '').toLowerCase().split('-')[0];
+        const continueUrl = new URL(landing);
+        if (code) continueUrl.searchParams.set('party', code); if(version)continueUrl.searchParams.set('v',version);
+        if (localized[lang]) continueUrl.searchParams.set('lang', lang);
+        continueUrl.searchParams.set('web', '1');
+        // Explicit click only: do not auto-redirect or lose room access after installation.
+        // On Chrome Android, intent fallback opens Play Store when the app is not installed.
+        const openApp = code ? 'intent://party?party=' + encodeURIComponent(code) + (version ? '&v=' + version : '') +
+          '#Intent;scheme=yonunca;package=com.mrodr.yonunca;S.browser_fallback_url=' + encodeURIComponent(STORE) + ';end' : '';
+        return { code, version, android, requiresChoice: Boolean(code && android && url.searchParams.get('web') !== '1'),
+          continueUrl: continueUrl.toString(), storeUrl: STORE, openApp };
+      }
+      window.YoNuncaPartyInviteRouter = { route };
+      const decision = route(window.location.href, navigator.userAgent, navigator.userAgentData?.platform || '');
+      window.YoNuncaPartyInviteDecision = decision;
+      const lang = (new URL(window.location.href).searchParams.get('lang') || navigator.language || 'es').toLowerCase().split('-')[0];
+      const playTranslations = {"es":{"chooseVote":"Elige tu respuesta","lobbyTitle":"Esperando al anfitrión","lobbyCopy":"En cuanto empiece la partida, verás aquí la primera pregunta.","players":"Jugadores","rounds":"Rondas","state":"Estado","room":"Sala","round":"Ronda","yes":"Lo he hecho","no":"No lo he hecho","resultsTitle":"Resultados de la ronda","resultsCopy":"¡Reacciona mientras llega la siguiente pregunta!","yesShort":"Sí","noShort":"No","notVoted":"Sin votar","closedTitle":"Sala cerrada","closedCopy":"La conexión ya no está disponible. Sal y entra en otra sala con un nuevo código.","waiting":"Esperando al anfitrión","question":"Pregunta","results":"Resultados","finished":"Finalizada","closed":"Cerrada","connected":"Conectado","voted":"Respuesta enviada","noSummary":"No hay resumen disponible.","time":"Tiempo","connecting":"Entrando en la sala…","invalidCode":"Introduce un código válido de 5 a 8 caracteres.","joinError":"No pudimos entrar en la sala. Comprueba el código y vuelve a intentarlo.","voteError":"No pudimos enviar tu respuesta. Inténtalo otra vez.","reactionError":"No pudimos enviar tu reacción. Inténtalo otra vez.","watchError":"Se ha perdido la conexión. Comprueba tu red.","roomMissing":"La sala ya no está disponible.","loading":"Preparando la conexión…","join":"Unirse a la sala","roomCode":"Código de sala","roomHint":"Introduce el código de la sala para unirte.","retry":"Reintentar","leave":"Salir de la sala","eyebrow":"Modo Party Online","connection":"Sin conectar","presence":"Tu presencia se mantiene mientras estás en la sala.","goodConnection":"Conectado"},"en":{"chooseVote":"Choose your answer","lobbyTitle":"Waiting for the host","lobbyCopy":"The first question will appear here when the game starts.","players":"Players","rounds":"Rounds","state":"Status","room":"Room","round":"Round","yes":"I have","no":"I have not","resultsTitle":"Round results","resultsCopy":"React while the next question is being prepared!","yesShort":"Yes","noShort":"No","notVoted":"Not voted","closedTitle":"Room closed","closedCopy":"The connection is no longer available. Leave and join another room with a new code.","waiting":"Waiting for host","question":"Question","results":"Results","finished":"Finished","closed":"Closed","connected":"Connected","voted":"Answer sent","noSummary":"No recap available.","time":"Time","connecting":"Joining the room…","invalidCode":"Enter a valid code of 5 to 8 characters.","joinError":"Could not join. Check the code and try again.","voteError":"Could not send your answer. Try again.","reactionError":"Could not send your reaction. Try again.","watchError":"Connection lost. Check your network.","roomMissing":"The room is no longer available.","loading":"Preparing connection…","join":"Join room","roomCode":"Room code","roomHint":"Enter the room code to join.","retry":"Retry","leave":"Leave room","eyebrow":"Online Party mode","connection":"Not connected","presence":"Your presence is maintained while you are in the room.","goodConnection":"Connected"},"fr":{"chooseVote":"Choisis ta réponse","lobbyTitle":"En attente de l’hôte","lobbyCopy":"La première question apparaîtra ici au début de la partie.","players":"Joueurs","rounds":"Manches","state":"État","room":"Salle","round":"Manche","yes":"Je l’ai fait","no":"Je ne l’ai pas fait","resultsTitle":"Résultats de la manche","resultsCopy":"Réagis en attendant la prochaine question !","yesShort":"Oui","noShort":"Non","notVoted":"Sans vote","closedTitle":"Salle fermée","closedCopy":"La connexion n’est plus disponible. Quitte et rejoins une autre salle avec un nouveau code.","waiting":"En attente de l’hôte","question":"Question","results":"Résultats","finished":"Terminée","closed":"Fermée","connected":"Connecté","voted":"Réponse envoyée","noSummary":"Aucun résumé disponible.","time":"Temps","connecting":"Connexion à la salle…","invalidCode":"Saisis un code valide de 5 à 8 caractères.","joinError":"Impossible de rejoindre. Vérifie le code et réessaie.","voteError":"Impossible d’envoyer ta réponse. Réessaie.","reactionError":"Impossible d’envoyer ta réaction. Réessaie.","watchError":"Connexion perdue. Vérifie ton réseau.","roomMissing":"La salle n’est plus disponible.","loading":"Préparation de la connexion…","join":"Rejoindre la salle","roomCode":"Code de la salle","roomHint":"Saisis le code pour rejoindre.","retry":"Réessayer","leave":"Quitter la salle","eyebrow":"Mode Party en ligne","connection":"Non connecté","presence":"Ta présence est maintenue tant que tu es dans la salle.","goodConnection":"Connecté"},"de":{"chooseVote":"Wähle deine Antwort","lobbyTitle":"Warten auf den Host","lobbyCopy":"Sobald das Spiel beginnt, erscheint hier die erste Frage.","players":"Spieler","rounds":"Runden","state":"Status","room":"Raum","round":"Runde","yes":"Habe ich","no":"Habe ich nicht","resultsTitle":"Rundenergebnisse","resultsCopy":"Reagiere, während die nächste Frage vorbereitet wird!","yesShort":"Ja","noShort":"Nein","notVoted":"Nicht abgestimmt","closedTitle":"Raum geschlossen","closedCopy":"Die Verbindung ist nicht mehr verfügbar. Verlasse den Raum und tritt mit einem neuen Code bei.","waiting":"Warten auf Host","question":"Frage","results":"Ergebnisse","finished":"Beendet","closed":"Geschlossen","connected":"Verbunden","voted":"Antwort gesendet","noSummary":"Keine Zusammenfassung verfügbar.","time":"Zeit","connecting":"Raum wird betreten…","invalidCode":"Gib einen gültigen Code mit 5 bis 8 Zeichen ein.","joinError":"Beitritt fehlgeschlagen. Prüfe den Code und versuche es erneut.","voteError":"Antwort konnte nicht gesendet werden. Versuche es erneut.","reactionError":"Reaktion konnte nicht gesendet werden. Versuche es erneut.","watchError":"Verbindung verloren. Prüfe dein Netzwerk.","roomMissing":"Der Raum ist nicht mehr verfügbar.","loading":"Verbindung wird vorbereitet…","join":"Raum beitreten","roomCode":"Raumcode","roomHint":"Gib den Raumcode ein, um beizutreten.","retry":"Erneut versuchen","leave":"Raum verlassen","eyebrow":"Online-Party-Modus","connection":"Nicht verbunden","presence":"Deine Anwesenheit bleibt erhalten, solange du im Raum bist.","goodConnection":"Verbunden"},"pt":{"chooseVote":"Escolhe a tua resposta","lobbyTitle":"À espera do anfitrião","lobbyCopy":"A primeira pergunta aparece aqui quando o jogo começar.","players":"Jogadores","rounds":"Rondas","state":"Estado","room":"Sala","round":"Ronda","yes":"Já fiz","no":"Nunca fiz","resultsTitle":"Resultados da ronda","resultsCopy":"Reage enquanto chega a próxima pergunta!","yesShort":"Sim","noShort":"Não","notVoted":"Sem voto","closedTitle":"Sala fechada","closedCopy":"A ligação já não está disponível. Sai e entra numa outra sala com um novo código.","waiting":"À espera do anfitrião","question":"Pergunta","results":"Resultados","finished":"Terminada","closed":"Fechada","connected":"Ligado","voted":"Resposta enviada","noSummary":"Não há resumo disponível.","time":"Tempo","connecting":"A entrar na sala…","invalidCode":"Introduz um código válido de 5 a 8 caracteres.","joinError":"Não foi possível entrar. Verifica o código e tenta de novo.","voteError":"Não foi possível enviar a resposta. Tenta novamente.","reactionError":"Não foi possível enviar a reação. Tenta novamente.","watchError":"Ligação perdida. Verifica a rede.","roomMissing":"A sala já não está disponível.","loading":"A preparar a ligação…","join":"Entrar na sala","roomCode":"Código da sala","roomHint":"Introduz o código da sala para entrar.","retry":"Tentar novamente","leave":"Sair da sala","eyebrow":"Modo Party online","connection":"Sem ligação","presence":"A tua presença mantém-se enquanto estás na sala.","goodConnection":"Ligado"},"it":{"chooseVote":"Scegli la tua risposta","lobbyTitle":"In attesa dell’host","lobbyCopy":"La prima domanda apparirà qui quando inizia la partita.","players":"Giocatori","rounds":"Turni","state":"Stato","room":"Stanza","round":"Turno","yes":"L’ho fatto","no":"Non l’ho fatto","resultsTitle":"Risultati del turno","resultsCopy":"Reagisci mentre arriva la prossima domanda!","yesShort":"Sì","noShort":"No","notVoted":"Senza voto","closedTitle":"Stanza chiusa","closedCopy":"La connessione non è più disponibile. Esci e accedi a un’altra stanza con un nuovo codice.","waiting":"In attesa dell’host","question":"Domanda","results":"Risultati","finished":"Terminata","closed":"Chiusa","connected":"Connesso","voted":"Risposta inviata","noSummary":"Nessun riepilogo disponibile.","time":"Tempo","connecting":"Ingresso nella stanza…","invalidCode":"Inserisci un codice valido di 5-8 caratteri.","joinError":"Impossibile entrare. Controlla il codice e riprova.","voteError":"Impossibile inviare la risposta. Riprova.","reactionError":"Impossibile inviare la reazione. Riprova.","watchError":"Connessione persa. Controlla la rete.","roomMissing":"La stanza non è più disponibile.","loading":"Preparazione della connessione…","join":"Entra nella stanza","roomCode":"Codice della stanza","roomHint":"Inserisci il codice della stanza per entrare.","retry":"Riprova","leave":"Esci dalla stanza","eyebrow":"Modalità Party online","connection":"Non connesso","presence":"La tua presenza viene mantenuta finché sei nella stanza.","goodConnection":"Connesso"}};
+      const nativePartyCopy = {"es":{"nativeCode":"Código","nativeGameCode":"Código de partida","nativeConn":"Estado de conexión","nativePending":"Pendiente","nativeWait":"Conectado. Esperando que el anfitrión inicie la partida…","nativeConnecting":"Intentando conectar con el anfitrión…","nativeTime":"Tiempo restante","nativeVotes":"Votos recibidos","nativeYes":"Lo han hecho","nativeNo":"No lo han hecho","nativeNV":"No votado","nativeReact":"Reacciona al resultado","nativeFinished":"Partida finalizada","nativeBack":"Volver al inicio","nativeLeave":"Salir de sala","nativePrefix":"YO NUNCA...","nativeJoinTitle":"Unirme como jugador","nativeJoinButton":"Unirme a la partida","nativeJoinBody":"Escribe el codigo de partida que te comparta el host.","nativeRecapOne":"1 ronda jugada","nativeRecapMany":"{n} rondas jugadas","nativeShare":"Una noche de Yo Nunca Party. ¿Te atreves a jugar con nosotros?"},"en":{"nativeCode":"Code","nativeGameCode":"Game code","nativeConn":"Connection status","nativePending":"Pending","nativeWait":"Connected. Waiting for host to start the game...","nativeConnecting":"Trying to connect automatically to host...","nativeTime":"Time left","nativeVotes":"Votes received","nativeYes":"Have done it","nativeNo":"Have not done it","nativeNV":"Did not vote","nativeReact":"React to results","nativeFinished":"Game finished","nativeBack":"Back to home","nativeLeave":"Leave room","nativePrefix":"NEVER HAVE I EVER...","nativeJoinTitle":"Join as player","nativeJoinButton":"Join game","nativeJoinBody":"Enter the game code shared by the host.","nativeRecapOne":"1 round played","nativeRecapMany":"{n} rounds played","nativeShare":"A night of Never Have I Ever Party. Dare to play with us?"},"fr":{"nativeCode":"Code","nativeGameCode":"Code de partie","nativeConn":"Etat de connexion","nativePending":"En attente","nativeWait":"Connecte. En attente du demarrage par l'hote...","nativeConnecting":"Tentative de connexion automatique a l'hote...","nativeTime":"Temps restant","nativeVotes":"Votes recus","nativeYes":"L'ont fait","nativeNo":"Ne l'ont pas fait","nativeNV":"Pas vote","nativeReact":"Reagis aux resultats","nativeFinished":"Partie terminee","nativeBack":"Retour a l'accueil","nativeLeave":"Quitter la salle","nativePrefix":"JE N'AI JAMAIS...","nativeJoinTitle":"Me rejoindre comme joueur","nativeJoinButton":"Rejoindre la partie","nativeJoinBody":"Saisis le code de partie partage par l'hote.","nativeRecapOne":"1 manche jouée","nativeRecapMany":"{n} manches jouées","nativeShare":"Une soirée Je n’ai jamais Party. Oses-tu jouer avec nous ?"},"de":{"nativeCode":"Code","nativeGameCode":"Spielcode","nativeConn":"Verbindungsstatus","nativePending":"Ausstehend","nativeWait":"Verbunden. Warte, bis der Host das Spiel startet...","nativeConnecting":"Automatische Verbindung zum Host wird versucht...","nativeTime":"Verbleibende Zeit","nativeVotes":"Erhaltene Stimmen","nativeYes":"Haben es gemacht","nativeNo":"Haben es nicht gemacht","nativeNV":"Nicht abgestimmt","nativeReact":"Auf Ergebnis reagieren","nativeFinished":"Spiel beendet","nativeBack":"Zur Startseite","nativeLeave":"Raum verlassen","nativePrefix":"ICH HABE NOCH NIE...","nativeJoinTitle":"Als Spieler beitreten","nativeJoinButton":"Spiel beitreten","nativeJoinBody":"Gib den Spielcode ein, den dir der Host geschickt hat.","nativeRecapOne":"1 Runde gespielt","nativeRecapMany":"{n} Runden gespielt","nativeShare":"Ein Abend mit Ich hab noch nie Party. Traust du dich mitzuspielen?"},"pt":{"nativeCode":"Codigo","nativeGameCode":"Codigo da partida","nativeConn":"Estado da ligacao","nativePending":"Pendente","nativeWait":"Ligado. A aguardar que o host inicie a partida...","nativeConnecting":"A tentar ligar automaticamente ao host...","nativeTime":"Tempo restante","nativeVotes":"Votos recebidos","nativeYes":"Ja fizeram","nativeNo":"Nao fizeram","nativeNV":"Nao votaram","nativeReact":"Reage ao resultado","nativeFinished":"Partida terminada","nativeBack":"Voltar ao inicio","nativeLeave":"Sair da sala","nativePrefix":"EU NUNCA...","nativeJoinTitle":"Entrar como jogador","nativeJoinButton":"Entrar na partida","nativeJoinBody":"Escreve o codigo da partida partilhado pelo host.","nativeRecapOne":"1 ronda jogada","nativeRecapMany":"{n} rondas jogadas","nativeShare":"Uma noite de Eu Nunca Party. Atreves-te a jogar connosco?"},"it":{"nativeCode":"Codice","nativeGameCode":"Codice partita","nativeConn":"Stato connessione","nativePending":"In attesa","nativeWait":"Connesso. In attesa che l'host avvii la partita...","nativeConnecting":"Tentativo di connessione automatica all'host...","nativeTime":"Tempo rimanente","nativeVotes":"Voti ricevuti","nativeYes":"L'hanno fatto","nativeNo":"Non lhanno fatto","nativeNV":"Non votato","nativeReact":"Reagisci al risultato","nativeFinished":"Partita terminata","nativeBack":"Torna alla home","nativeLeave":"Esci dalla stanza","nativePrefix":"NON HO MAI...","nativeJoinTitle":"Entra come giocatore","nativeJoinButton":"Entra nella partita","nativeJoinBody":"Inserisci il codice partita condiviso dall'host.","nativeRecapOne":"1 turno giocato","nativeRecapMany":"{n} turni giocati","nativeShare":"Una serata Non ho mai Party. Ti va di giocare con noi?"}};
+      const playCopy = {...(playTranslations[lang] || playTranslations.es),...(nativePartyCopy[lang] || nativePartyCopy.es)};
+      window.YoNuncaPartyPlayCopy = playCopy;
+      if(document.documentElement) document.documentElement.lang = playTranslations[lang] ? lang : "es";
+      document.querySelectorAll?.("[data-play-text]")?.forEach(el => { const value=playCopy[el.dataset.playText]; if(value) el.textContent=value; });
+      const landingCopy = {
+        es: ['Para crear una sala, descarga Yo Nunca en Android. Si tienes un código, puedes unirte aquí sin descargar nada.',
+          'Pide el código a un amigo que haya creado una sala Party desde Yo Nunca en Android. Introdúcelo aquí para jugar, sin instalar nada.',
+          'Descarga Yo Nunca y crea tu sala'],
+        en: ['To create a room, download Yo Nunca on Android. If you have a code, you can join here without installing.',
+          'Ask a friend who created a Party room in the Android app for the room code. Enter it here to play without installing.',
+          'Get Yo Nunca and create your room'],
+        fr: ['Pour créer une salle, télécharge Yo Nunca sur Android. Si tu as un code, rejoins la partie ici sans installer.',
+          'Demande le code à un ami qui a créé une salle Party sur Android. Saisis-le ici pour jouer sans installer.',
+          'Télécharger Yo Nunca et créer une salle'],
+        de: ['Um einen Raum zu erstellen, lade Yo Nunca für Android herunter. Mit einem Code kannst du hier ohne Installation beitreten.',
+          'Bitte einen Freund, der in der Android-App einen Party-Raum erstellt hat, um den Raumcode. Gib ihn hier ein und spiele ohne Installation.',
+          'Yo Nunca laden und Raum erstellen'],
+        pt: ['Para criar uma sala, descarrega Yo Nunca no Android. Se tiveres um código, podes entrar aqui sem instalar.',
+          'Pede o código a um amigo que criou uma sala Party no Android. Introduz o código aqui para jogar sem instalar.',
+          'Descarrega Yo Nunca e cria a tua sala'],
+        it: ['Per creare una stanza, scarica Yo Nunca su Android. Se hai un codice, entra qui senza installare nulla.',
+          'Chiedi il codice a un amico che ha creato una stanza Party dall’app Android. Inseriscilo qui per giocare senza installare.',
+          'Scarica Yo Nunca e crea la tua stanza'],
+      }[lang] || ['Para crear una sala, descarga Yo Nunca en Android. Con un código puedes jugar aquí.',
+        'Pide a un amigo que cree una sala en Android y escribe aquí su código.', 'Descarga Yo Nunca y crea tu sala'];
+      const download = document.getElementById('androidDownloadSection');
+      if (download && decision.android && decision.code) download.classList.remove('hidden');
+      if (!decision.code) {
+        const explanation = document.getElementById('webJoinExplanation');
+        explanation.textContent = landingCopy[decision.android ? 0 : 1];
+        explanation.classList.remove('hidden');
+        if (decision.android) {
+          const hostStore = document.getElementById('androidHostStore');
+          hostStore.textContent = landingCopy[2];
+          hostStore.classList.remove('hidden');
+        }
+      }
+      if (!decision.requiresChoice) return;
+      document.getElementById('androidInviteShell').classList.remove('hidden');
+      document.getElementById('partyGameShell').classList.add('hidden');
+      const copy = localized[lang] || localized.es;
+      ['inviteTitle','inviteHint','inviteCodeLabel','inviteCopy','invitePlayStore','inviteInstallHelp','inviteOpenApp','inviteContinueWeb'].forEach((id,index) => {
+        document.getElementById(id).textContent = copy[index];
+      });
+      const codeInput = document.getElementById('inviteCode');
+      codeInput.value = decision.code;
+      document.getElementById('invitePlayStore').href = decision.storeUrl;
+      document.getElementById('inviteOpenApp').href = decision.openApp;
+      document.getElementById('inviteContinueWeb').href = decision.continueUrl;
+      document.getElementById('inviteCopy').addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(decision.code);
+          document.getElementById('inviteCopyStatus').textContent = copy[8];
+        } catch {
+          codeInput.focus(); codeInput.select();
+          document.getElementById('inviteCopyStatus').textContent = copy[9];
+        }
+      });
+    })();
+  </script>
+
+  <script type="module">
+    if (!window.YoNuncaPartyInviteDecision?.requiresChoice) {
+    try {
+    const CFG={apiKey:"AIzaSyBx7eIcSrFFQ-TAaGM1DQJ1GNcHc1wDHkg",authDomain:"yo-nunca-85b0c.firebaseapp.com",projectId:"yo-nunca-85b0c",databaseURL:"https://yo-nunca-85b0c-default-rtdb.europe-west1.firebasedatabase.app",storageBucket:"yo-nunca-85b0c.firebasestorage.app",messagingSenderId:"814751987159",appId:"1:814751987159:web:5849912e1b43a82899c792"};
+    const TOTAL=10,VOTE_SECONDS=20,QUEUE="party_queue",QUEUE_STALE=45000,QUEUE_HEART=15000,QUEUE_RETRY=4000,ACTIVE_SLOTS=99,PLAYER_KEY="party_web_player_id_v2",CLIENT_KEY="party_web_client_player_id_v2",ROOM_LOOKUP_ATTEMPTS=12,ROOM_LOOKUP_RETRY_MS=500;
+
+    const i18n={'es':{eyebrow:'Modo party online',pillConn:'Sin conectar',pillConnected:'Conectado a Firebase',label_roomCode:'Codigo de sala',hint_roomCode:'Añade el codigo de la sala para unirte',btn_join:'Unirse a la sala',footer_presence:'Tu presencia se publica en Firebase mientras la sala siga viva. Si cierras esta pagina, se limpia automaticamente.',btn_leave:'Salir de la sala',download_title:'Descarga la app',download_desc:'Si quieres crear salas o jugar tambien desde la app nativa puedes descargarla aquí.',store_google:'Google Play',store_appstore:'App Store (próximamente)'},'en':{eyebrow:'Party mode online',pillConn:'Not connected',pillConnected:'Connected to Firebase',label_roomCode:'Room code',hint_roomCode:'Add the room code to join',btn_join:'Join room',footer_presence:'Your presence is published in Firebase while the room is active. If you close this page, it will be cleaned up automatically.',btn_leave:'Leave room',download_title:'Download the app',download_desc:'If you want to create rooms or play from the native app, you can download it here.',store_google:'Google Play',store_appstore:'App Store coming soon'},'fr':{eyebrow:'Mode party en ligne',pillConn:'Non connecté',pillConnected:'Connecté à Firebase',label_roomCode:'Code de la salle',hint_roomCode:'Ajouter le code de la salle pour rejoindre',btn_join:'Rejoindre la salle',footer_presence:'Votre présence est publiée dans Firebase tant que la salle est active. Si vous fermez cette page, elle sera nettoyée automatiquement.',btn_leave:'Quitter la salle',download_title:'Télécharger l\'app',download_desc:'Si vous voulez créer des salles ou jouer depuis l\'app native, vous pouvez la télécharger ici.',store_google:'Google Play',store_appstore:'App Store bientôt'},'de':{eyebrow:'Party-Modus online',pillConn:'Nicht verbunden',pillConnected:'Mit Firebase verbunden',label_roomCode:'Zimmernummer',hint_roomCode:'Fügen Sie den Zimmernummer hinzu, um den Raum beizutreten',btn_join:'Raum beitreten',footer_presence:'Ihre Anwesenheit wird in Firebase veröffentlicht, während der Raum aktiv ist. Wenn Sie diese Seite schließen, wird sie automatisch bereinigt.',btn_leave:'Raum verlassen',download_title:'App herunterladen',download_desc:'Wenn Sie Zimmer erstellen oder aus der nativen App spielen möchten, können Sie diese hier herunterladen.',store_google:'Google Play',store_appstore:'App Store kommt bald'},'pt':{eyebrow:'Modo party online',pillConn:'Não conectado',pillConnected:'Conectado ao Firebase',label_roomCode:'Código da sala',hint_roomCode:'Adicione o código da sala para entrar',btn_join:'Entrar na sala',footer_presence:'Sua presença é publicada no Firebase enquanto a sala estiver ativa. Se você fechar esta página, ela será limpa automaticamente.',btn_leave:'Sair da sala',download_title:'Baixar o app',download_desc:'Se você quer criar salas ou jogar também do app nativo, você pode baixá-lo aqui.',store_google:'Google Play',store_appstore:'App Store em breve'},'it':{eyebrow:'Modalità party online',pillConn:'Non connesso',pillConnected:'Connesso a Firebase',label_roomCode:'Codice della stanza',hint_roomCode:'Aggiungi il codice della stanza per entrare',btn_join:'Entra nella stanza',footer_presence:'La tua presenza è pubblicata su Firebase mentre la stanza è attiva. Se chiudi questa pagina, verrà pulita automaticamente.',btn_leave:'Esci dalla stanza',download_title:'Scarica l\'app',download_desc:'Se vuoi creare stanze o giocare anche dall\'app nativa, puoi scaricarla qui.',store_google:'Google Play',store_appstore:'App Store presto'}}
+    const getLang=()=>{
+      const p=new URLSearchParams(window.location.search).get('lang');
+      if(p&&i18n[p]) return p;
+      let navLang = '';
+      if(typeof navigator!=='undefined'){
+        navLang = navigator.language || navigator.userLanguage || (Array.isArray(navigator.languages) && navigator.languages.length > 0 ? navigator.languages[0] : '');
+      }
+      const m=(String(navLang||'').toLowerCase()).split(/[-_]/)[0];
+      return (m&&i18n[m])?m:'es';
+    };
+    // Solo cambia el texto, no el HTML interno (para no borrar iconos)
+    const applyI18n = () => {
+      const lang = getLang();
+      document.documentElement.lang = lang;
+      const texts = i18n[lang] || i18n.es;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n') || '';
+        if (key && texts[key]) {
+          if (el.classList.contains('store') && el.querySelector('.store-text')) {
+            el.querySelector('.store-text').textContent = texts[key];
+          } else if ((el.tagName === 'BUTTON' || el.tagName === 'A') && el.querySelector('.btn-text')) {
+            el.querySelector('.btn-text').textContent = texts[key];
+          } else if (el.tagName === 'BUTTON' || el.tagName === 'A') {
+            el.textContent = texts[key];
+          } else {
+            el.textContent = texts[key];
+          }
+        }
+      });
+    };
+    const currentLang=()=>getLang();
+    const playText=key=>window.YoNuncaPartyPlayCopy?.[key]||key;
+    const getText=(key)=>{const lang=currentLang();return(i18n[lang]||i18n.es)[key]||''}
+
+    const {initializeApp}=await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js");
+    const {getAuth,signInAnonymously}=await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js");
+    const {getDatabase,ref,get,onValue,remove,runTransaction,set,update,onDisconnect}=await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-database.js");
+    const {getFirestore,collection,doc,onSnapshot,orderBy,query,setDoc,updateDoc,deleteDoc,Timestamp}=await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js");
+
+    const app=initializeApp(CFG),auth=getAuth(app),rtdb=getDatabase(app,CFG.databaseURL),db=getFirestore(app);
+    const {isPartyV2,createPartyV2Transport}=await import('./party-v2-transport.mjs');
+    let v2Session=null,v2RoundUnsub=null,joinGeneration=0,v2Online=false;
+    async function newV2Session(){
+      const {getFunctions,httpsCallable}=await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-functions.js");
+      const action=httpsCallable(getFunctions(app,'us-central1'),'v130PartyV2Action');
+      const session=createPartyV2Transport({
+        call: async input => (await action(input)).data,
+        watch: (path,next,error) => onValue(ref(rtdb,path),snap=>next(snap.val()),error),
+        write: (path,value) => set(ref(rtdb,path),value),
+        disconnect: path => onDisconnect(ref(rtdb,path)),
+        uid: () => auth.currentUser?.uid,
+        onConnectionError: () => { if(v2Session!==session)return;v2Online=false; connected(false); status(playText('watchError'),'error'); render(); },
+        onConnectionChange: online=>{if(v2Session!==session)return;v2Online=online; const active=['lobby','question','results'].includes(state.roomData?.status);connected(online&&active);render();},
+      });
+      return session;
+    }
+    const byId=(id)=>document.getElementById(id);
+    const ui={heroSub:byId('heroSub'),joinSection:byId('joinSection'),joinControls:byId('joinControls'),roomFooter:byId('roomFooter'),roomCode:byId('roomCode'),joinButton:byId('joinButton'),btnLeave:byId('btnLeave'),statusLine:byId('statusLine'),pillConn:byId('pillConn'),pillRoom:byId('pillRoom'),pillPhase:byId('pillPhase'),pillPlayers:byId('pillPlayers'),pillVotes:byId('pillVotes'),pillTimer:byId('pillTimer'),gamePanel:byId('gamePanel'),gameHeader:byId('gameHeader'),gameRoomCode:byId('gameRoomCode'),btnLeaveGame:byId('btnLeaveGame'),lobbyCard:byId('lobbyCard'),lobbyPlayers:byId('lobbyPlayers'),roundTotalLobby:byId('roundTotalLobby'),lobbyStatus:byId('lobbyStatus'),questionCard:byId('questionCard'),questionStatusPill:byId('questionStatusPill'),roundNow:byId('roundNow'),roundTotal:byId('roundTotal'),yoNuncaText:byId('yoNuncaText'),questionPhrase:byId('questionPhrase'),btnYes:byId('btnYes'),btnNo:byId('btnNo'),votedHint:byId('votedHint'),resultsCard:byId('resultsCard'),resYes:byId('resYes'),resNo:byId('resNo'),resNV:byId('resNV'),rcWow:byId('rcWow'),rcHeart:byId('rcHeart'),rcLaugh:byId('rcLaugh'),rcFire:byId('rcFire'),reactButtons:[...document.querySelectorAll('.react')],finishedCard:byId('finishedCard'),summaryList:byId('summaryList'),closedCard:byId('closedCard')}
+    const state={authUid:null,roomCode:"",roomData:null,players:[],votesCount:0,connected:false,joining:false,queueWaitReject:null,queueAbortError:null,queueClaimInFlight:false,queueDocId:null,queuePosition:0,queueUnsubscribe:null,queueHeartbeatTimer:null,queueRetryTimer:null,roomUnsubscribe:null,playersUnsubscribe:null,slotDisconnect:null,playerDisconnect:null,presenceSlotKey:null,selfPlayerId:null,localVotedRounds:new Set(),pendingVotes:new Set(),voteEpoch:0,localReactedRounds:new Set(),lastRoundId:null};
+
+    const root=(c)=>`partyRooms/${c}`,meta=(c)=>`${root(c)}/meta`,playersPath=(c)=>`${root(c)}/players`,playerPath=(c,p)=>`${playersPath(c)}/${p}`,votePath=(c,r,p)=>`${root(c)}/votes/${r}/${p}`,slotPath=(s)=>`partyPresence/slots/${s}`;
+    const hide=(el,v)=>el&&el.classList.toggle('hidden',!!v);
+    const normCode=(v)=>String(v||'').trim().toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,8);
+    const rid=(p)=>`${p}_${Math.random().toString(36).slice(2,10)}`;
+    const esc=(s)=>String(s||'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#039;');
+    const reactions=(x)=>({wow:Math.max(0,Number(x?.wow||0)),heart:Math.max(0,Number(x?.heart||0)),laugh:Math.max(0,Number(x?.laugh||0)),fire:Math.max(0,Number(x?.fire||0))});
+    const reactionSelections=(x)=>!x||typeof x!=="object"?{}:Object.entries(x).reduce((acc,[playerId,reaction])=>{if(playerId&&(reaction==='wow'||reaction==='heart'||reaction==='laugh'||reaction==='fire'))acc[playerId]=reaction;return acc},{});
+    const roundResult=(x)=>!x||typeof x!=="object"?null:{yes:Math.max(0,Math.floor(Number(x.yes||0))),no:Math.max(0,Math.floor(Number(x.no||0))),notVoted:Math.max(0,Math.floor(Number(x.notVoted||0))),totalVotes:Math.max(0,Math.floor(Number(x.totalVotes||0))),totalPlayers:Math.max(0,Math.floor(Number(x.totalPlayers||0)))};
+    const roundRows=(x)=>Array.isArray(x)?x.map((e)=>{const r=roundResult(e);return r?{...r,roundNumber:Math.max(1,Math.floor(Number(e?.roundNumber||1))),questionText:typeof e?.questionText==="string"?e.questionText:""}:null}).filter(Boolean):[];
+    const roomData=(x,f='')=>({code:String(x?.code||f).trim(),hostPlayerId:String(x?.hostPlayerId||'').trim(),status:typeof x?.status==='string'?x.status:'lobby',voteTimeSeconds:Math.max(1,Math.floor(Number(x?.voteTimeSeconds||VOTE_SECONDS))),totalRounds:Math.max(1,Math.floor(Number(x?.totalRounds||TOTAL))),roundIndex:Number.isFinite(Number(x?.roundIndex))?Math.floor(Number(x.roundIndex)):-1,currentRoundId:typeof x?.currentRoundId==='string'&&x.currentRoundId?x.currentRoundId:null,questionText:typeof x?.questionText==='string'?x.questionText:null,questionDeadlineAt:Number.isFinite(Number(x?.questionDeadlineAt))?Number(x.questionDeadlineAt):null,resultsShownAt:Number.isFinite(Number(x?.resultsShownAt))?Number(x.resultsShownAt):null,results:roundResult(x?.results),reactionCounts:reactions(x?.reactionCounts),reactionSelections:reactionSelections(x?.reactionSelections),roundSummaries:roundRows(x?.roundSummaries),closedReason:typeof x?.closedReason==='string'?x.closedReason:null,transport:typeof x?.transport==='string'?x.transport:''});
+    const playerRows=(x)=>!x||typeof x!=="object"?[]:Object.values(x).map((e)=>!e||typeof e.id!=="string"||e.online!==true?null:{id:e.id,isHost:e.isHost===true,online:true}).filter(Boolean);
+    const queueFresh=(t,now)=>!!(t?.updatedAt&&typeof t.updatedAt.toMillis==='function'&&now-t.updatedAt.toMillis()<=QUEUE_STALE);
+    function stored(k,p){try{const e=localStorage.getItem(k);if(e)return e;const c=rid(p);localStorage.setItem(k,c);return c}catch{return rid(p)}}
+    function clientId(hostId){const base=stored(PLAYER_KEY,'party');if(base&&base!==hostId)return base;const alt=stored(CLIENT_KEY,'party_web');return alt!==hostId?alt:rid('party_web')}
+    function status(msg,type='info'){const t=String(msg||'').trim();ui.statusLine.textContent=t;ui.statusLine.className=t?'status '+type:'status hidden';const gameStatus=document.getElementById('gameStatus');gameStatus.textContent=type==='error'?t:'';gameStatus.className=t&&type==='error'?'status error':'status hidden'}
+    // Cambia la visibilidad de los elementos según el estado de la sala
+    function joinVisibility() {
+      const d = state.roomData;
+      const phase = d?.status || '';
+      const inGame = d && (phase === 'question' || phase === 'results' || phase === 'finished');
+      // Mostrar siempre el logo y el header
+      document.querySelector('#partyGameShell .top').classList.remove('hidden');
+      // Mostrar/ocultar panel de unión
+      hide(ui.joinSection, inGame || state.roomCode || state.connected || state.joining);
+      hide(ui.joinControls, inGame || state.roomCode || state.connected || state.joining);
+      // Footer solo si hay sala o se está uniendo
+      hide(ui.roomFooter, !(state.roomCode || state.joining || state.connected));
+      // Panel de juego solo si hay datos de sala
+      hide(ui.gamePanel, !d);
+      ui.btnLeave.disabled = !state.roomCode && !state.joining;
+    }
+    function connected(v){state.connected=v;ui.pillConn.textContent=v?playText('goodConnection'):playText('connection');ui.pillConn.className=v?'pill ok':'pill';joinVisibility()}
+    function reset(keep=false){state.roomData=null;state.players=[];state.votesCount=0;state.connected=false;state.localVotedRounds.clear();state.pendingVotes.clear();state.voteEpoch++;state.localReactedRounds.clear();state.lastRoundId=null;state.selfPlayerId=null;if(!keep)state.roomCode='';connected(false);render()}
+    async function ensureAuth(){if(auth.currentUser?.uid){state.authUid=auth.currentUser.uid;return state.authUid}try{const c=await signInAnonymously(auth);state.authUid=c.user.uid;return state.authUid}catch(e){console.error('[Party] auth',e);throw new Error('No se pudo iniciar sesion anonima en Firebase.')}}
+    async function cancelDisc(){const tasks=[];if(state.playerDisconnect){tasks.push(state.playerDisconnect.cancel().catch(()=>undefined));state.playerDisconnect=null}if(state.slotDisconnect){tasks.push(state.slotDisconnect.cancel().catch(()=>undefined));state.slotDisconnect=null}if(tasks.length)await Promise.allSettled(tasks)}
+    function stopWatch(){if(state.roomUnsubscribe){state.roomUnsubscribe();state.roomUnsubscribe=null}if(state.playersUnsubscribe){state.playersUnsubscribe();state.playersUnsubscribe=null}}
+    async function cleanupQueue(finalStatus='cancelled'){
+      if(state.queueHeartbeatTimer){window.clearInterval(state.queueHeartbeatTimer);state.queueHeartbeatTimer=null}
+      if(state.queueRetryTimer){window.clearInterval(state.queueRetryTimer);state.queueRetryTimer=null}
+      if(state.queueUnsubscribe){state.queueUnsubscribe();state.queueUnsubscribe=null}
+      const id=state.queueDocId;state.queueDocId=null;state.queuePosition=0;state.queueClaimInFlight=false;state.queueAbortError=null;
+      if(!id)return;
+      try{await updateDoc(doc(db,QUEUE,id),{status:finalStatus,updatedAt:Timestamp.now()})}catch{}
+      try{await deleteDoc(doc(db,QUEUE,id))}catch{}
+    }
+
+    async function releaseTransport(showMsg=false){
+      if(showMsg) ++joinGeneration;
+      if(v2Session){
+        stopWatch();
+        if(v2RoundUnsub){v2RoundUnsub();v2RoundUnsub=null}
+        const session=v2Session;v2Session=null;v2Online=false;
+        await session.leave();
+        reset(false);if(showMsg)status(playText('leave'),'info');
+        return;
+      }
+      stopWatch();
+      if(state.queueWaitReject){const err=state.queueAbortError||new Error('Has salido de la cola virtual.');const reject=state.queueWaitReject;state.queueWaitReject=null;state.queueAbortError=err;reject(err)}
+      await cleanupQueue('cancelled');
+      await cancelDisc();
+      const tasks=[];
+      if(state.roomCode&&state.selfPlayerId)tasks.push(remove(ref(rtdb,playerPath(state.roomCode,state.selfPlayerId))).catch(()=>undefined));
+      if(state.presenceSlotKey)tasks.push(remove(ref(rtdb,slotPath(state.presenceSlotKey))).catch(()=>undefined));
+      if(tasks.length)await Promise.allSettled(tasks);
+      state.presenceSlotKey=null;reset(false);if(showMsg)status('Has salido de la sala.','info')
+    }
+
+    async function registerDisc(code,playerId){
+      state.playerDisconnect=onDisconnect(ref(rtdb,playerPath(code,playerId)));await state.playerDisconnect.remove();
+      if(state.presenceSlotKey){state.slotDisconnect=onDisconnect(ref(rtdb,slotPath(state.presenceSlotKey)));await state.slotDisconnect.remove()}
+    }
+
+    async function trySlot(authUid,code,playerId,role){
+      const sessionId=rid('party_session'),claimedAt=Date.now();
+      const tx=await runTransaction(ref(rtdb,'partyPresence/slots'),(currentValue)=>{
+        const current=currentValue&&typeof currentValue==='object'?{...currentValue}:{};let next=null;
+        for(let i=0;i<ACTIVE_SLOTS;i+=1){const key=`slot_${String(i).padStart(3,'0')}`;const value=current[key];if(!value||typeof value!=='object'||!value.sessionId){next=key;break}}
+        if(!next)return;current[next]={sessionId,authUid,playerId,roomCode:code,role,claimedAt};return current;
+      },{applyLocally:false});
+      if(!tx.committed)return false;
+      const entry=Object.entries(tx.snapshot.val()||{}).find(([,v])=>v?.sessionId===sessionId);if(!entry)throw new Error('No se pudo reservar capacidad para la sala.');state.presenceSlotKey=entry[0];return true;
+    }
+
+    async function waitQueue(authUid,code,playerId,role){
+      const qref=doc(collection(db,QUEUE));let resolved=false,admitted=false;state.queueDocId=qref.id;state.queueAbortError=null;state.queuePosition=0;
+      await setDoc(qref,{authUid,playerId,roomCode:code,role,sessionId:rid('party_queue'),status:'waiting',createdAt:Timestamp.now(),updatedAt:Timestamp.now()});
+      const heartbeat=async()=>{if(!state.queueDocId)return;try{await updateDoc(doc(db,QUEUE,state.queueDocId),{updatedAt:Timestamp.now()})}catch{}};
+      state.queueHeartbeatTimer=window.setInterval(()=>{void heartbeat()},QUEUE_HEART);
+      const q=query(collection(db,QUEUE),orderBy('createdAt','asc'));
+      await new Promise((resolve,reject)=>{
+        const ok=()=>{if(resolved)return;resolved=true;admitted=true;state.queueWaitReject=null;resolve()};
+        const fail=(error)=>{if(resolved)return;resolved=true;state.queueWaitReject=null;reject(error)};
+        state.queueWaitReject=fail;
+        const claim=async()=>{
+          if(resolved||state.queueClaimInFlight||!state.queueDocId)return;if(state.queueAbortError){fail(state.queueAbortError);return}if(state.queuePosition!==1)return;
+          state.queueClaimInFlight=true;
+          try{
+            const roomSnap=await get(ref(rtdb,meta(code)));if(!roomSnap.exists()){state.queueAbortError=new Error('La sala ya no esta disponible.');fail(state.queueAbortError);return}
+            const claimed=await trySlot(authUid,code,playerId,role);if(!claimed)return;
+            try{await updateDoc(doc(db,QUEUE,state.queueDocId),{status:'admitted',updatedAt:Timestamp.now()})}catch{}
+            ok();
+          }catch(error){fail(error instanceof Error?error:new Error(String(error?.message||'No se pudo salir de la cola.')))}
+          finally{state.queueClaimInFlight=false}
+        };
+        state.queueRetryTimer=window.setInterval(()=>{void claim()},QUEUE_RETRY);
+        state.queueUnsubscribe=onSnapshot(q,(snapshot)=>{
+          const now=Date.now();const waiting=snapshot.docs.map((d)=>({id:d.id,...d.data()})).filter((entry)=>entry.status==='waiting'&&queueFresh(entry,now));
+          const pos=waiting.findIndex((entry)=>entry.id===state.queueDocId)+1;state.queuePosition=pos>0?pos:0;if(state.queuePosition>0)status(`Servidores ocupados. Estas en la cola virtual. Posicion ${state.queuePosition}.`,'warn');void claim();
+        },(error)=>fail(new Error(error?.message||'No se pudo observar la cola virtual.')))
+      }).finally(async()=>{await cleanupQueue(admitted?'admitted':'cancelled')})
+    }
+
+    async function reserveSlot(authUid,code,playerId,role){if(await trySlot(authUid,code,playerId,role))return;status('Servidores ocupados. Entrando en cola virtual...','warn');await waitQueue(authUid,code,playerId,role)}
+    async function fetchRoomMetaWithRetry(code){
+      for(let attempt=1;attempt<=ROOM_LOOKUP_ATTEMPTS;attempt+=1){
+        const roomSnap=await get(ref(rtdb,meta(code)));
+        if(roomSnap.exists()) return roomSnap;
+        if(attempt<ROOM_LOOKUP_ATTEMPTS){
+          await new Promise((resolve)=>window.setTimeout(resolve,ROOM_LOOKUP_RETRY_MS));
+        }
+      }
+      throw new Error('No existe una sala activa con ese codigo.');
+    }
+    async function upsertPlayer(code,playerId,authUid){await set(ref(rtdb,playerPath(code,playerId)),{id:playerId,isHost:false,online:true,authUid,updatedAt:Date.now()})}
+
+    function render(){
+      const d=state.roomData;hide(ui.gamePanel,!d);hide(ui.gameHeader, !d);if(d) ui.gameRoomCode.textContent = state.roomCode;hide(document.querySelector('#partyGameShell .hero'), !!d);hide(document.querySelector('.download'), !!d || !window.YoNuncaPartyInviteDecision?.android || !window.YoNuncaPartyInviteDecision?.code);hide(ui.roomFooter, !!d);ui.pillRoom.textContent=state.roomCode?`${playText('room')} ${state.roomCode}`:playText('room');hide(ui.pillRoom,!state.roomCode);ui.pillPlayers.textContent=`${playText('players')}: ${state.players.length}`;ui.pillVotes.textContent=`Votos: ${state.votesCount}`;ui.lobbyPlayers.textContent=String(state.players.length);
+      if(!d){ui.pillPhase.textContent=playText('waiting');ui.pillPhase.className='pill';hide(ui.pillTimer,true);hide(ui.lobbyCard,true);hide(ui.questionCard,true);hide(ui.resultsCard,true);hide(ui.finishedCard,true);hide(ui.closedCard,true);ui.summaryList.innerHTML='';ui.votedHint.textContent='';joinVisibility();return}
+      document.querySelectorAll?.('[data-room-code]')?.forEach(el=>{el.textContent=state.roomCode});
+      const paint=(id,value)=>{const el=document.getElementById(id);if(el)el.textContent=value};
+      paint('nativeLobbyConnection',playText(state.connected?'connected':'nativePending'));
+      paint('nativeLobbyHint',playText(state.connected?'nativeWait':'nativeConnecting'));
+      paint('nativeVotesReceived',String(state.votesCount)+'/'+String(state.players.length));
+      paint('nativeRecap', (Array.isArray(d.roundSummaries)?d.roundSummaries.length:0)===1?playText('nativeRecapOne'):playText('nativeRecapMany').replace('{n}',String(Array.isArray(d.roundSummaries)?d.roundSummaries.length:0)));
+      const leaveLabel=d.status==='finished'||d.status==='closed'?'nativeBack':'nativeLeave';
+      ui.btnLeaveGame.textContent=playText(leaveLabel);
+      const phase=d.status||'conectado';ui.roundTotalLobby.textContent=String(d.totalRounds||TOTAL);ui.lobbyStatus.textContent=playText(phase==='lobby'?'connected':phase);ui.pillPhase.textContent=playText(phase==='lobby'?'connected':phase);ui.pillPhase.className=phase==='question'?'pill warn':phase==='finished'?'pill ok':phase==='closed'?'pill danger':'pill';
+      hide(ui.lobbyCard,phase!=='lobby');hide(ui.questionCard,phase!=='question');hide(ui.resultsCard,phase!=='results');hide(ui.finishedCard,phase!=='finished');hide(ui.closedCard,phase!=='closed');
+      ui.rcWow.textContent=String(Number(d.reactionCounts?.wow||0));ui.rcHeart.textContent=String(Number(d.reactionCounts?.heart||0));ui.rcLaugh.textContent=String(Number(d.reactionCounts?.laugh||0));ui.rcFire.textContent=String(Number(d.reactionCounts?.fire||0));
+      const selectedReaction=v2Session?Array.from(state.localReactedRounds)[0]||'':state.selfPlayerId?String(d.reactionSelections?.[state.selfPlayerId]||''):'';
+      ui.reactButtons.forEach((button)=>{button.classList.toggle('active',(button.dataset.r||'')===selectedReaction);button.disabled=!!v2Session&&!state.connected;});
+      if(phase==='question'){ui.roundNow.textContent=String((d.roundIndex||0)+1);ui.roundTotal.textContent=String(d.totalRounds||TOTAL);ui.yoNuncaText.textContent=playText('nativePrefix');ui.questionPhrase.textContent=String(d.questionText||'...');hide(ui.questionStatusPill, true);const voted=state.localVotedRounds.has(d.roundIndex),pending=state.pendingVotes.has(d.currentRoundId);ui.btnYes.disabled=voted||pending||!state.connected;ui.btnNo.disabled=voted||pending||!state.connected;ui.votedHint.textContent=voted?playText('voted'):''}
+      if(phase==='results'){const r=d.results||{yes:0,no:0,notVoted:0};ui.resYes.textContent=String(r.yes||0);ui.resNo.textContent=String(r.no||0);ui.resNV.textContent=String(r.notVoted||0)}
+      if(phase==='finished'){const rows=Array.isArray(d.roundSummaries)?d.roundSummaries:[];ui.summaryList.innerHTML=rows.length?rows.map((row)=>`<div class="summaryItem"><div class="muted">${esc(playText('round'))} ${Number(row.roundNumber||0)}</div><strong>${esc(String(row.questionText||''))}</strong><div class="muted">${esc(playText('yesShort'))}: ${Number(row.yes||0)} | ${esc(playText('noShort'))}: ${Number(row.no||0)} | ${esc(playText('notVoted'))}: ${Number(row.notVoted||0)}</div></div>`).join(''):'<div class="summaryItem muted">'+esc(playText('noSummary'))+'</div>'}
+      joinVisibility()
+    }
+
+    function timer(){const d=state.roomData;if(!d||d.status!=='question'||!d.questionDeadlineAt){hide(ui.pillTimer,true);const timerText=document.getElementById('nativeTimeLeft');if(timerText)timerText.textContent='—';return}const secs=Math.max(0,Math.ceil((Number(d.questionDeadlineAt)-Date.now())/1000));const timerText=document.getElementById('nativeTimeLeft');if(timerText)timerText.textContent=String(secs)+'s';ui.pillTimer.textContent=`${playText('time')}: ${secs}s`;hide(ui.pillTimer,false)}
+    function watchPlayers(code){
+      if(state.playersUnsubscribe)state.playersUnsubscribe();
+      const session=v2Session;
+      const updatePlayers=raw=>{if(session===v2Session){state.players=playerRows(session&&raw?Object.fromEntries(Object.entries(raw).map(([id,row])=>[id,{...row,online:row?.connections?.[row.sessionId]===true}])):raw);render()}};
+      const watchError=()=>status(playText('watchError'),'error');
+      state.playersUnsubscribe=session?session.watchPlayers(updatePlayers,watchError):onValue(ref(rtdb,playersPath(code)),snap=>updatePlayers(snap.val()),watchError);
+    }
+    function watchRoom(code){
+      if(state.roomUnsubscribe)state.roomUnsubscribe();
+      const session=v2Session;
+      const updateRoom=raw=>{
+        if(session!==v2Session)return;
+        if(!raw){
+          connected(false);status(playText('roomMissing'),'error');
+          state.roomData={code,hostPlayerId:'',status:'closed',voteTimeSeconds:VOTE_SECONDS,totalRounds:TOTAL,roundIndex:-1,currentRoundId:null,questionText:null,questionDeadlineAt:null,resultsShownAt:null,results:null,reactionCounts:reactions(null),roundSummaries:[],closedReason:'room_missing',transport:''};
+          render();return;
+        }
+        const d=roomData(raw,code);
+        if(session?d.transport!=='rtdb-v2':d.transport&&d.transport!=='rtdb'){status(playText('joinError'),'error');connected(false);return}
+        state.roomData=d;state.votesCount=Math.max(0,Math.floor(Number(raw?.votesCount||0)));
+        if(d.currentRoundId!==state.lastRoundId){
+          state.lastRoundId=d.currentRoundId;if(d.status==='question')ui.votedHint.textContent='';
+          state.localReactedRounds.clear();
+          if(v2RoundUnsub){v2RoundUnsub();v2RoundUnsub=null}
+          if(session&&d.currentRoundId){
+            const roundId=d.currentRoundId, roundIndex=d.roundIndex;
+            v2RoundUnsub=session.watchOwnRound(roundId,
+              ballot=>{if(session===v2Session&&state.lastRoundId===roundId&&['yes','no'].includes(ballot?.choice)){state.localVotedRounds.add(roundIndex);render()}},
+              reaction=>{if(session===v2Session&&state.lastRoundId===roundId){
+                state.localReactedRounds.clear();if(['wow','heart','laugh','fire'].includes(reaction?.reaction))state.localReactedRounds.add(reaction.reaction);render()
+              }},
+              ()=>{status(playText('watchError'),'error')});
+          }
+        }
+        const active=d.status==='lobby'||d.status==='question'||d.status==='results';connected(active&&(!session||v2Online));
+        if(d.status==='lobby')status('','info');
+        else if(d.status==='question')status('','info');
+        else if(d.status==='results')status('','info');
+        else if(d.status==='finished')status('','info');
+        else if(d.status==='closed')status('','info');
+        render();
+      };
+      const fail=()=>{status(playText('watchError'),'error');connected(false);render()};
+      state.roomUnsubscribe=session?session.watchRoom(updateRoom,fail):onValue(ref(rtdb,meta(code)),snap=>updateRoom(snap.val()),fail);
+    }
+
+    async function joinRoomFlow(rawCode) {
+      const code = normCode(rawCode);
+      if (!/^[ABCDEFGHJKLMNPQRSTUVWXYZ23456789]{7}$/.test(code)) {
+        status(playText('invalidCode'), 'error');
+        ui.roomCode.focus();
+        return;
+      }
+      if (state.joining) return;
+      state.joining = true; const attempt=++joinGeneration;
+      state.roomCode = code;
+      joinVisibility();
+      status(playText('connecting'), 'info');
+      try {
+        await releaseTransport(false);
+        if(attempt!==joinGeneration)return;
+        state.roomCode = code;
+        joinVisibility();
+        const authUid = await ensureAuth();
+        if(attempt!==joinGeneration)return;
+        const invite=window.YoNuncaPartyInviteDecision;
+        if(isPartyV2(code,invite?.code===code?invite.version:undefined)){
+          const session=await newV2Session();
+          if(attempt!==joinGeneration)return;
+          v2Session=session;v2Online=false;
+          const member=await session.join(code);
+          if(attempt!==joinGeneration||v2Session!==session){await session.leave();return}
+          state.selfPlayerId=member.playerId;ui.roomCode.value=code;
+          session.watchPresence();watchPlayers(code);watchRoom(code);
+          return;
+        }
+        throw new Error('Invitación de una versión anterior. Pide una nueva invitación.');
+      } catch (error) {
+        console.error('[Party] join', error);
+        try {
+          await releaseTransport(false);
+        } catch (cleanupError) {
+          console.error('[Party] cleanup after failed join', cleanupError);
+        }
+        status(playText('joinError'), 'error');
+        ui.roomCode.focus();
+      } finally {
+        state.joining = false;
+        joinVisibility();
+      }
+    }
+
+    async function vote(choice){
+      if(!state.roomCode||!state.roomData||!state.selfPlayerId||!state.authUid)return;
+      if(state.roomData.status!=='question'||!state.roomData.currentRoundId||!['yes','no'].includes(choice))return;
+      const code=state.roomCode, playerId=state.selfPlayerId, authUid=state.authUid, roundId=state.roomData.currentRoundId, roundIndex=state.roomData.roundIndex, epoch=state.voteEpoch;
+      if(state.localVotedRounds.has(roundIndex)||state.pendingVotes.has(roundId))return;
+      state.pendingVotes.add(roundId);render();
+      try{
+        if(!v2Session)throw new Error('Party no disponible');await v2Session.vote(roundId,choice);
+        if(state.voteEpoch===epoch)state.localVotedRounds.add(roundIndex);
+      }catch(error){console.error('[Party] vote',error);if(state.voteEpoch===epoch)status(playText('voteError'),'error')}
+      finally{if(state.voteEpoch===epoch){state.pendingVotes.delete(roundId);render()}}
+    }
+
+    async function react(reaction){
+      if(!state.roomCode||!state.roomData||state.roomData.status!=='results'||!state.selfPlayerId)return;
+      try{
+        if(!v2Session||!state.connected)return;await v2Session.react(state.roomData.currentRoundId,reaction);
+      }catch(error){console.error('[Party] react',error);status(playText('reactionError'),'error')}
+    }
+
+    ui.roomCode.addEventListener('input',()=>{ui.roomCode.value=normCode(ui.roomCode.value)});
+    ui.roomCode.addEventListener('keydown',(e)=>{if(e.key==='Enter'){e.preventDefault();void joinRoomFlow(ui.roomCode.value)}});
+    ui.joinButton.addEventListener('click',()=>{void joinRoomFlow(ui.roomCode.value)});
+    ui.btnLeave.addEventListener('click',()=>{void releaseTransport(true).then(()=>ui.roomCode.focus())});
+    ui.btnLeaveGame.addEventListener('click',()=>{void releaseTransport(true).then(()=>ui.roomCode.focus())});
+    ui.btnYes.addEventListener('click',()=>{void vote('yes')});
+    ui.btnNo.addEventListener('click',()=>{void vote('no')});
+    ui.reactButtons.forEach((button)=>button.addEventListener('click',()=>{void react(button.dataset.r||'')}));
+
+    const recapCopy = {
+      es: ['Reta a tus amigos','Una pregunta, mil historias. Juega a Yo Nunca Party con tus amigos.','Invitación copiada.'],
+      en: ['Challenge your friends','One question, a thousand stories. Play Yo Nunca Party with friends.','Invitation copied.'],
+      fr: ['Défie tes amis','Une question, mille histoires. Joue à Yo Nunca Party avec tes amis.','Invitation copiée.'],
+      de: ['Fordere deine Freunde heraus','Eine Frage, tausend Geschichten. Spiele Yo Nunca Party mit Freunden.','Einladung kopiert.'],
+      pt: ['Desafia os teus amigos','Uma pergunta, mil histórias. Joga Yo Nunca Party com os amigos.','Convite copiado.'],
+      it: ['Sfida i tuoi amici','Una domanda, mille storie. Gioca a Yo Nunca Party con gli amici.','Invito copiato.']
+    }[currentLang()] || ['Reta a tus amigos','Juega a Yo Nunca Party con tus amigos.','Invitación copiada.'];
+    const guestShare = document.getElementById('guestShare');
+    guestShare.textContent = recapCopy[0];
+    guestShare.addEventListener('click', async () => {
+      const publicUrl = 'https://sinamistudio.com/apps/yo-nunca/v130/play-party/';
+      const feedback = document.getElementById('guestShareStatus');
+      if (navigator.share) {
+        try {
+          await navigator.share({ title: 'Yo Nunca Party', text: recapCopy[1], url: publicUrl });
+          return;
+        } catch (error) {
+          if (error?.name === 'AbortError') return;
+        }
+      }
+      try {
+        await navigator.clipboard.writeText(recapCopy[1] + '\n' + publicUrl);
+        feedback.textContent = recapCopy[2];
+      } catch {
+        feedback.textContent = publicUrl;
+      }
+    });
+    window.setInterval(timer,300);applyI18n();render();try{await ensureAuth()}catch(error){status(playText('watchError'),'error')}
+    ui.joinButton.disabled = false;
+    const autoCode = window.YoNuncaPartyInviteDecision?.code || '';
+    if(autoCode){ui.roomCode.value=autoCode;void joinRoomFlow(autoCode)}else{ui.roomCode.focus()}
+    } catch (error) {
+      // CDN or initialization failure: keep the original invitation and give a retry.
+      const lang = (new URL(window.location.href).searchParams.get('lang') || navigator.language || 'es').toLowerCase().split('-')[0];
+      const message = {
+        es: ['No hemos podido conectar. Comprueba tu conexión y vuelve a intentarlo.', 'Reintentar'],
+        en: ['Could not connect. Check your connection and try again.', 'Retry'],
+        fr: ['Connexion impossible. Vérifie ta connexion et réessaie.', 'Réessayer'],
+        de: ['Verbindung fehlgeschlagen. Prüfe deine Verbindung und versuche es erneut.', 'Erneut versuchen'],
+        pt: ['Não foi possível ligar. Verifica a ligação e tenta de novo.', 'Tentar novamente'],
+        it: ['Connessione non riuscita. Controlla la rete e riprova.', 'Riprova']
+      }[lang] || ['No hemos podido conectar. Comprueba tu conexión y vuelve a intentarlo.', 'Reintentar'];
+      const status = document.getElementById('statusLine');
+      status.textContent = message[0]; status.className = 'status error';
+      document.getElementById('roomCode').value = window.YoNuncaPartyInviteDecision?.code || '';
+      document.getElementById('pillConn').textContent = window.YoNuncaPartyPlayCopy?.connection || 'Sin conectar';
+      const retry = document.getElementById('bootstrapRetry');
+      retry.textContent = message[1]; retry.classList.remove('hidden');
+      retry.addEventListener('click', () => window.location.reload());
+    }
+    }
+  </script>
+</body>
+</html>
